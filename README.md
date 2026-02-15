@@ -18,7 +18,7 @@ Navigiere in dein ComfyUI `custom_nodes` Verzeichnis und clone das Repository:
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/DEIN-USERNAME/ComfyUI-FixedSeedController.git
+git clone https://github.com/Slartibart23/ComfyUI-FixedSeedController.git
 ```
 
 ### Methode 2: Manuelle Installation
